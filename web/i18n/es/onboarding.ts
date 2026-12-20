@@ -331,7 +331,7 @@ export const ES_ONBOARDING: Record<string, string> = {
   "Open Import": "Abrir Importar",
   "Open the desktop app on your computer (Mac, Windows or Linux) and trust it in Settings › Your computer (⇧D).": "Abre la app de escritorio en tu ordenador (Mac, Windows o Linux) y confía en él en Ajustes › Tu ordenador (⇧D).",
   "Settings › Import from your computer (⇧D, I): Scan, tick what you want, Import. Each part says done, skipped or failed.": "Ajustes › Importar desde tu ordenador (⇧D, I): Escanear, marca lo que quieras, Importar. Cada parte indica hecho, omitido o fallido.",
-  "Without the desktop app: in a terminal on your Mac or Linux computer, taskdesk export-to <this server> brings the same over SSH.": "Sin la app de escritorio: en un terminal de tu ordenador Mac o Linux, taskdesk export-to <this server> trae lo mismo por SSH.",
+  "Without the desktop app: in a terminal on your Mac or Linux computer, taskdesk export-to <this server> brings the same over SSH.": "Sin la app de escritorio: en un terminal de tu ordenador Mac o Linux, taskdesk export-to <este servidor> trae lo mismo por SSH.",
   "GitHub, Linear, Google, Slack, Notion, … for every agent.": "GitHub, Linear, Google, Slack, Notion, … para cada agente.",
   "Open connectors": "Abrir conectores",
   "Settings › Connectors": "Ajustes › Conectores",
